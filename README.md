@@ -268,3 +268,13 @@ MIT License. See [LICENSE](LICENSE).
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
 - [Issues](https://github.com/zakirkun/deep-eye/issues)
+
+
+## 📎 Limitation
+Retrieval quality depends on document source.
+Content may contain factual errors, verify important information manually.
+## 🤝 Contribute
+Submit documents, prompts and bugfixes via PR.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
