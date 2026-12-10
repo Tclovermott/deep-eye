@@ -278,3 +278,10 @@ Submit documents, prompts and bugfixes via PR.
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## 💬 Where to talk
+- Bug → Issues
+- Feature request / idea → Discussions
+## 📄 License
+MIT
