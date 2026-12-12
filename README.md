@@ -285,3 +285,31 @@ Submit documents, prompts and bugfixes via PR.
 - Feature request / idea → Discussions
 ## 📄 License
 MIT
+
+
+## Plugins (v1 — Coming Soon)
+
+deep-eye v2 will introduce a first-class plugin system.
+
+### Plugin Types
+| Type | Hook Point |
+|------|------------|
+| `item-processor` | Transform items on create/update |
+| `auth-provider` | Alternative authentication backends |
+| `webhook-handler` | Reactions to domain events |
+| `storage-backend` | Replace default DB with custom storage |
+
+### Example
+```java
+@Plugin(type = "item-processor", name = "auto-tag")
+public class AutoTagPlugin implements ItemProcessor {
+  @Override
+  public Item process(Item item) {
+    if (item.getName().contains("urgent")) item.addTag("urgent");
+    return item;
+  }
+}
+```
+
+### Status
+🔬 Design phase — share feedback in the [Plugins RFC](https://github.com/Tclovermott/deep-eye/discussions/123).
